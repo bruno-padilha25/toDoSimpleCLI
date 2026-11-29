@@ -1,6 +1,7 @@
 require_relative 'task'
 require_relative 'utils'
-require_relative 'utils'
+
+require 'sqlite3'
 
 class Todo 
   attr_reader :tasks

@@ -1,4 +1,6 @@
-DB_FILE = "/tmp/todo_data.db"
+DB_FILE = "/tmp/.todo_data.db"
+
+require 'sqlite3'
 
 def load_tasks()
   tasks = {}

@@ -1,5 +1,3 @@
-#!/usr/bin/env ruby
-
 require_relative 'task'
 require_relative 'lib'
 require_relative 'utils'
@@ -97,5 +95,3 @@ def main()
     puts 'Invalid command, use \'help\' for more.'
   end
 end
-
-main()

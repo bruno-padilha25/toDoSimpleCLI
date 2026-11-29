@@ -6,11 +6,12 @@ A simple and fast command-line task manager built with Ruby and SQLite3. No bloa
 
 only linux.
 
-### Usage
+### Usage and Build
 
-Use it direct with ruby intrepeter in the 'main.rb' file,
-make 'main.rb' file into executable with chmod+x, and run or
-use tebako to transform into a executable.
+Use 'bundle install' to install the depedencies.
+Depedencies: sqlite3 ~> 2.10
+
+If you have ruby installed, you can use with the ruby intepreter from the file bin/todos.rb direct, recomend to turn the todos.rb into a executable with chmod+x linux command. So you dont need to use ruby command everytime to run the program, recomend to remove the ruby extension (.rb) from bin/todos.rb
 
 ## Command Usage
 
